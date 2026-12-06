@@ -9,7 +9,7 @@ description = "Jewish halachic times (zmanim): sunrise, Shema, Mincha, Shabbat e
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = [
     "pyluach>=2.2",
     "timezonefinder>=6.5",

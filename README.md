@@ -15,7 +15,7 @@ library on about 28,000 cases (see [Testing](#testing)).
 pip install git+https://github.com/shmueld/jewish-zmanim-py
 ```
 
-Requires Python 3.9+. Dependencies: `pyluach` (Hebrew calendar), `timezonefinder`
+Requires Python 3.10+. Dependencies: `pyluach` (Hebrew calendar), `timezonefinder`
 (timezone from coordinates), and `tzdata` on Windows.
 
 ## Usage
