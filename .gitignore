@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+golden/node_modules/
+.env
+*.pdf
+*.ttf
+*.otf
+*.woff
+*.woff2
+reports/

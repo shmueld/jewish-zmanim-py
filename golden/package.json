@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "type": "module",
+  "description": "Generates golden data from the JS reference library",
+  "dependencies": {
+    "jewish-zmanim": "1.0.6"
+  }
+}
