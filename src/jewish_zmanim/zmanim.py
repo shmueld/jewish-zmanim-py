@@ -231,7 +231,8 @@ class Zmanim:
 
     @staticmethod
     def get_city_info_by_row(row: CityRow, when: When) -> CityInfo:
-        name = row.tz_name or ("Israel" if row.country_en == "Israel" else row.city_en or "")
+        # JS uses the legacy alias "Israel"; new Linux systems do not ship it (tzdata-legacy).
+        name = row.tz_name or ("Asia/Jerusalem" if row.country_en == "Israel" else row.city_en or "")
         try:
             local = _local(when, ZoneInfo(name))
             offset, dst = get_timezone_info(_ymd(local), name)
